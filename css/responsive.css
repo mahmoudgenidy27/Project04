@@ -1,0 +1,19 @@
+@media (max-width: 1300px) {
+    header .carousel-inner .carousel-item.active .carousel-caption > h2 {
+font-size: clamp(30px, 6vw, 50px);
+}
+}
+
+@media (max-width: 371px) and (max-width) {
+
+}
+@media (max-width: 371px) and (max-width) {
+
+}
+@media (max-width: 371px) and (max-width) {
+
+}
+@media (max-width: 371px) and (max-width) {
+    
+}
+@media (max-width: 371px) and (max-width) {}
